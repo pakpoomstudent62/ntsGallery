@@ -1,0 +1,6 @@
+deepface==0.0.92
+opencv-python-headless
+fastapi
+uvicorn
+numpy
+tensorflow-cpu
